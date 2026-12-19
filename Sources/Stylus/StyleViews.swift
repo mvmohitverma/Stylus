@@ -270,7 +270,10 @@ struct VinylStyleView: View {
     let scale: CGFloat
 
     var body: some View {
-        let deck = min(size.height * 0.7, size.width * 0.5)
+        let deck = min(size.height * 0.7, size.width * 0.4)
+        // The plinth is 1.18 decks wide and starts 0.12 in, so the column must be 1.3 to contain it.
+        let deckColumn = deck * 1.3
+        let textWidth = size.width - 160 * scale - deckColumn - 70 * scale
         ZStack {
             BackgroundView(backdrop: model.backdrop, version: model.artworkVersion,
                            palette: model.palette, isPlaying: model.isPlaying)
@@ -299,7 +302,7 @@ struct VinylStyleView: View {
                     TurntableDeck(model: model, side: deck)
                         .offset(x: deck * 0.12)
                 }
-                .frame(width: deck * 1.15, height: deck, alignment: .leading)
+                .frame(width: deckColumn, height: deck, alignment: .leading)
 
                 VStack(alignment: .leading, spacing: 26 * scale) {
                     ClockView(size: 64 * scale, palette: model.palette)
@@ -314,7 +317,7 @@ struct VinylStyleView: View {
                     .id(model.track?.id)
                     .transition(.blurFade)
                     HandLyrics(model: model, layout: .journal, size: 52 * scale, centered: false,
-                               maxWidth: size.width * 0.38)
+                               maxWidth: textWidth)
                         .frame(height: size.height * 0.4)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
