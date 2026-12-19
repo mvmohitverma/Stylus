@@ -11,9 +11,13 @@ Built with SwiftUI and SpriteKit. No third-party packages, no account, no API ke
 | --- | --- |
 | ![Cinema style, road trip scene](docs/cinema-road-trip.jpg) | ![Cinema style, monsoon scene](docs/cinema-monsoon.jpg) |
 
-**Aura style**
+| Ink | Vinyl |
+| --- | --- |
+| ![Ink style](docs/ink.jpg) | ![Vinyl style](docs/vinyl.jpg) |
 
-![Aura style](docs/screenshot.png)
+| Aura | Clock |
+| --- | --- |
+| ![Aura style](docs/screenshot.png) | ![Clock style](docs/clock.jpg) |
 
 ## Features
 
