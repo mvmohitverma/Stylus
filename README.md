@@ -5,14 +5,15 @@ Spotify and turns it into a live scene with time-synced lyrics, album-art colour
 
 Built with SwiftUI and SpriteKit. No third-party packages, no account, no API keys.
 
-![Stylus demo](docs/screenshot.png)
+![Cinema style, romance scene](docs/cinema-romance.jpg)
 
-<!-- Screenshot placeholders: add the images to docs/ and uncomment.
-![Cinema style](docs/cinema.png)
-![Ink style](docs/ink.png)
-![Vinyl style](docs/vinyl.png)
-![Clock style](docs/clock.png)
--->
+| Road trip | Monsoon |
+| --- | --- |
+| ![Cinema style, road trip scene](docs/cinema-road-trip.jpg) | ![Cinema style, monsoon scene](docs/cinema-monsoon.jpg) |
+
+**Aura style**
+
+![Aura style](docs/screenshot.png)
 
 ## Features
 
